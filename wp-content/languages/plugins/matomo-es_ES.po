@@ -1,0 +1,1725 @@
+# Translation of Plugins - Matomo Analytics &#8211; Ethical Stats. Powerful Insights. - Stable (latest release) in Spanish (Spain)
+# This file is distributed under the same license as the Plugins - Matomo Analytics &#8211; Ethical Stats. Powerful Insights. - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-09-23 22:10:52+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: es\n"
+"Project-Id-Version: Plugins - Matomo Analytics &#8211; Ethical Stats. Powerful Insights. - Stable (latest release)\n"
+
+#: classes/WpMatomo/Admin/views/advanced_settings.php:113
+msgid "If no page view occurs, then server side tracking is used. This setting controls how long Matomo waits before deciding to do server side tracking."
+msgstr "Si no se visualiza ninguna página, se utiliza el seguimiento del lado del servidor. Este ajuste controla el tiempo que Matomo espera antes de decidir hacer el seguimiento del lado del servidor."
+
+#: classes/WpMatomo/Admin/views/advanced_settings.php:112
+msgid "Server side tracking, however, can result in less useful data, so before doing it Matomo will try to use JavaScript tracking on the next pageview."
+msgstr "El seguimiento del lado del servidor, sin embargo, puede dar lugar a datos menos útiles, por lo que antes de hacerlo Matomo intentará utilizar el seguimiento de JavaScript en la siguiente vista de página."
+
+#: classes/WpMatomo/Admin/views/advanced_settings.php:111
+msgid "When E-commerce events like cart updates and orders occur during AJAX or REST requests they must be tracked using server side tracking."
+msgstr "Cuando los eventos de comercio electrónico, como las actualizaciones del carrito y los pedidos, se producen durante solicitudes AJAX o REST, deben rastrearse utilizando el seguimiento del lado del servidor."
+
+#: classes/WpMatomo/Admin/views/advanced_settings.php:100
+msgid "Server side tracking delay"
+msgstr "Retraso de seguimiento del lado del servidor"
+
+#: classes/WpMatomo/Admin/views/advanced_settings.php:109
+msgid "Number of seconds delay before server side tracking is executed."
+msgstr "Número de segundos de retraso antes de que se ejecute el seguimiento del lado del servidor."
+
+#: classes/WpMatomo/Admin/SystemReport.php:1338
+msgid "Warning: Your WordPress site does not appear to have a system cron job set up to run the WordPress cron. Matomo uses the WordPress cron to generate reports and to delete temporary data to provide compliance with various privacy regulations (e.g., GDPR)."
+msgstr "Advertencia: Al parecer tu sitio de WordPress no tiene una tarea cron del sistema configurada para ejecutar el cron de WordPress. Matomo utiliza el cron de WordPress para generar informes y eliminar datos temporales para cumplir con diversas normas de privacidad (por ejemplo, el RGPD)."
+
+#: classes/WpMatomo/Admin/SystemReport.php:1340
+msgid "Without a system cron job set up, these tasks may be run irregularly or infrequently, which could lead to personal data being retained longer than allowed."
+msgstr "Sin una tarea cron del sistema configurada, estas tareas pueden ejecutarse de manera irregular o con poca frecuencia, lo que podría hacer que los datos personales se conserven más tiempo del permitido."
+
+#: classes/WpMatomo/Admin/views/systemreport.php:274
+msgid "Pick a task to run"
+msgstr "Elige una tarea para ejecutar"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:268
+msgid "Run scheduled task"
+msgstr "Ejecutar tarea programada"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:267
+msgid "Run a scheduled task by name."
+msgstr "Ejecuta una tarea programada por su nombre."
+
+#: classes/WpMatomo/Admin/views/systemreport.php:261
+msgid "Regenerate tracking code"
+msgstr "Regenerar código de seguimiento"
+
+#: classes/WpMatomo/Admin/SystemReport.php:273
+msgid "Task ran successfully"
+msgstr "La tarea se ha ejecutado correctamente"
+
+#: classes/WpMatomo/Admin/SystemReport.php:265
+msgid "No task specified."
+msgstr "No se ha especificado ninguna tarea."
+
+#: classes/WpMatomo/Admin/SystemReport.php:256
+#: classes/WpMatomo/Admin/SystemReport.php:275
+msgid "Matomo Error"
+msgstr "Error de Matomo"
+
+#: classes/WpMatomo/Admin/SystemReport.php:254
+msgid "JavaScript tracking code regenerated successfully."
+msgstr "El código de seguimiento JavaScript se ha regenerado correctamente."
+
+#: classes/WpMatomo/Updater.php:168
+msgid "Invalid version. The given version is greater than the current Matomo version."
+msgstr "Versión no válida. La versión proporcionada es mayor que la versión actual de Matomo."
+
+#: classes/WpMatomo/Updater.php:164
+msgid "Invalid version. Please specify a full version identifier like \"5.0.0\"."
+msgstr "Versión no válida. Por favor, especifica un identificador de versión completa como «5.0.0»."
+
+#: classes/WpMatomo/Admin/views/tracking.php:256
+msgid "Use server generated Visitor ID"
+msgstr "Utilizar el ID de visitante generado por el servidor"
+
+#: classes/WpMatomo/Admin/views/tracking.php:250
+msgid "Note that using this setting may not be allowed by your local privacy regulations, as some regulations require consent to be given before using a visitor ID and/or tracking ecommerce events."
+msgstr "Ten en cuenta que tal vez las normas de privacidad locales no permitan el uso de esta configuración, ya que algunas exigen que se otorgue el consentimiento antes de usar un ID de visitante o rastrear eventos de comercio electrónico."
+
+#: classes/WpMatomo/Admin/WhatsNewNotifications.php:284
+msgid "New Premium Plugin"
+msgstr "Nuevo plugin premium"
+
+#: classes/WpMatomo/Admin/views/marketplace.php:198
+msgid "New!"
+msgstr "¡Novedad!"
+
+#: classes/WpMatomo/Admin/WhatsNewNotifications.php:288
+msgid "Broken carts, glitchy checkouts, unresponsive contact forms – they're not just annoyances; they're revenue pitfalls waiting to happen."
+msgstr "Carritos rotos, fallos en los pagos, formularios de contacto en los que no responden. No son solo molestias, son problemas en los ingresos que están a punto de ocurrir."
+
+#: classes/WpMatomo/Admin/WhatsNewNotifications.php:285
+msgid "Crash Analytics"
+msgstr "Análisis de fallos"
+
+#: classes/WpMatomo/Admin/WhatsNewNotifications.php:286
+msgid "Uncover Errors and Elevate Your Site’s Performance"
+msgstr "Descubre errores y mejora el rendimiento de tu sitio"
+
+#: classes/WpMatomo/Admin/WhatsNewNotifications.php:291
+msgid "With Crash Analytics, you can improve user experience, boost conversion rates and grow revenue with 100% website reliability."
+msgstr "Con Crash Analytics, puedes mejorar la experiencia del usuario, aumentar las tasas de conversión y aumentar los ingresos con una confiabilidad del sitio web del 100%."
+
+#: classes/WpMatomo/Admin/views/tracking.php:798
+msgid "If enabling on demand, add '&debug=1' to tracker requests to trigger debug output."
+msgstr "Si se activa bajo demanda, añade «&debug=1» a las peticiones de seguimiento para activar la salida de depuración."
+
+#: classes/WpMatomo/Admin/views/tracking.php:784
+msgid "If your tracking code is not working as expected, this setting may help you find out why. When enabled, the tracker debug mode will output diagnostic information in tracking requests. It is recommended to only enable it when/if you need it, and disable it immediately after."
+msgstr "Si tu código de seguimiento no funciona como esperabas, este ajuste puede ayudarte a averiguar por qué. Cuando está activado, el modo de depuración del rastreador mostrará información de diagnóstico en las solicitudes de seguimiento. Se recomienda activarlo solo cuando/si lo necesitas, y desactivarlo inmediatamente después."
+
+#: classes/WpMatomo/Admin/views/tracking.php:783
+msgid "Developer Settings"
+msgstr "Ajustes de desarrollador"
+
+#: classes/WpMatomo/Admin/views/tracking.php:745
+#: classes/WpMatomo/Admin/views/tracking.php:771
+msgid "This setting does not apply to the Manual tracking mode."
+msgstr "Este ajuste no se aplica al modo de seguimiento «Manual»."
+
+#: classes/WpMatomo/Admin/views/tracking.php:744
+msgid "Choose if you want to force Matomo to use HTTP or HTTPS."
+msgstr "Elige si quieres forzar a Matomo a usar HTTP o HTTPS."
+
+#: classes/WpMatomo/Admin/views/tracking.php:689
+msgid "Settings for Manual Tracking mode"
+msgstr "Ajustes para el modo de seguimiento «Manual»"
+
+#: classes/WpMatomo/Admin/views/tracking.php:688
+msgid "Note: these settings will only apply if the Manual tracking mode is active."
+msgstr "Nota: estos ajustes solo se aplicarán si está activo el modo de seguimiento «Manual»."
+
+#: classes/WpMatomo/Admin/views/tracking.php:692
+msgid "With the Manual tracking mode, you can write the JavaScript tracking code yourself, customizing it any way you need to. Matomo for WordPress will then embed this script into your website's HTML."
+msgstr "Con el modo de seguimiento manual, puedes escribir el código JavaScript de seguimiento y personalizarlo según lo necesites. Matomo para WordPress integrará este script en el HTML de tu sitio web."
+
+#: classes/WpMatomo/Admin/views/tracking.php:701
+msgid "Enter your tracking code here. If you need a starting point, you can use the Auto tracking mode settings and view the generated code in the above section. Have a look at the system report to get a list of all available JS tracker and tracking API endpoints. Note: all you need to do is define the code here. You don't need to embed it into your website, our plugin does this automatically. %s"
+msgstr "Introduce aquí tu código de seguimiento. Si necesitas un punto de partida, puedes usar la configuración del modo de seguimiento automático y ver el código que se generó en la sección anterior. Consulta el informe del sistema para obtener una lista de todos los rastreadores JS y los puntos finales de la API de seguimiento disponibles. Nota: Solo tienes que definir el código aquí. No es necesario integrarlo en tu sitio web; nuestro complemento lo hace automáticamente. %s"
+
+#: classes/WpMatomo/Admin/views/tracking.php:394
+#: classes/WpMatomo/Admin/views/tracking.php:690
+msgid "Inactive"
+msgstr "Inactivo"
+
+#: classes/WpMatomo/Admin/views/tracking.php:393
+msgid "Settings for Auto Tracking mode"
+msgstr "Ajustes del modo seguimiento automático"
+
+#: classes/WpMatomo/Admin/views/tracking.php:392
+msgid "Note: these settings will only apply if the Auto tracking mode is active."
+msgstr "Nota: estos ajustes sólo se aplicarán si está activo el modo seguimiento automático."
+
+#: classes/WpMatomo/Admin/views/tracking.php:380
+msgid "This setting does not apply to the Tag Manager tracking mode."
+msgstr "Este ajuste no se aplica al modo de seguimiento de Tag Manager."
+
+#: classes/WpMatomo/Admin/views/tracking.php:286
+msgid "Track WordPress User ID"
+msgstr "Rastrear el ID de usuario de WordPress"
+
+#: classes/WpMatomo/Admin/views/get_started.php:100
+msgid "Hide this page"
+msgstr "Ocultar esta página"
+
+#: classes/WpMatomo/Admin/TrackingSettings.php:279
+msgid "Manual"
+msgstr "Manual"
+
+#: classes/WpMatomo/Admin/TrackingSettings.php:275
+msgid "Auto (recommended)"
+msgstr "Automático (recomendado)"
+
+#: classes/WpMatomo/Admin/Menu.php:216 classes/WpMatomo/Admin/Menu.php:217
+msgid "Help"
+msgstr "Ayuda"
+
+#: classes/WpMatomo/Admin/views/tracking.php:531
+msgid "Link Tracking"
+msgstr "Seguimiento de enlaces"
+
+#: classes/WpMatomo/Admin/views/tracking.php:510
+msgid "Treats all subdomains as part of the same website, by adding a *.-prefix to the tracked domain."
+msgstr "Trata todos los subdominios como parte del mismo sitio web, añadiendo un prefijo *.- al dominio rastreado."
+
+#: classes/WpMatomo/Admin/views/tracking.php:497
+msgid "Track visitors across subdomains by adding a *.-prefix to the cookie domain."
+msgstr "Sigue a los visitantes a través de subdominios añadiendo un prefijo *.- al dominio de la cookie."
+
+#: classes/WpMatomo/Admin/views/tracking.php:490
+msgid "Subdomains"
+msgstr "Subdominios"
+
+#: classes/WpMatomo/Admin/views/tracking.php:456
+msgid "If necessary, you can limit the cookie lifetime to avoid tracking your users over a longer period."
+msgstr "Si es necesario, puedes limitar la duración de las cookies para evitar el seguimiento de tus usuarios durante un periodo más largo."
+
+#: classes/WpMatomo/Admin/views/tracking.php:448
+msgid "Disable the use of tracking cookies entirely. Using this setting may make it easier to achieve privacy compliance, but Matomo will not be able to recognize returning visitors as effectively."
+msgstr "Desactiva por completo el uso de cookies de seguimiento. Utilizar este ajuste puede facilitar el cumplimiento de las normas de privacidad, pero Matomo no podrá reconocer con la misma eficacia a los visitantes que regresen."
+
+#: classes/WpMatomo/Admin/views/tracking.php:441
+msgid "Privacy"
+msgstr "Privacidad"
+
+#: classes/WpMatomo/Admin/views/info_help.php:19
+msgid "Enter search term"
+msgstr "Introduce un término de búsqueda"
+
+#: classes/WpMatomo/Admin/views/tracking.php:205
+msgid "Tracking mode"
+msgstr "Modo de seguimiento"
+
+#: classes/WpMatomo/Admin/views/tracking.php:227
+msgid "Ecommerce Tracking"
+msgstr "Seguimiento del comercio electrónico"
+
+#: classes/WpMatomo/Admin/views/tracking.php:225
+msgid "These settings apply to all tracking modes (unless otherwise stated)."
+msgstr "Estos ajustes se aplican a todos los modos de seguimiento (salvo que se indique lo contrario)."
+
+#: classes/WpMatomo/Admin/views/tracking.php:224
+msgid "General Tracking Settings"
+msgstr "Ajustes generales de seguimiento"
+
+#: classes/WpMatomo/Admin/views/tracking.php:268
+#: classes/WpMatomo/Admin/views/tracking.php:589
+msgid "Other Tracking"
+msgstr "Otro seguimiento"
+
+#: classes/WpMatomo/Admin/views/tracking.php:360
+msgid "On new post of type"
+msgstr "En la nueva entrada de tipo"
+
+#: classes/WpMatomo/Admin/views/tracking.php:355
+msgid "Create Matomo annotations on"
+msgstr "Crear anotaciones Matomo en"
+
+#: classes/WpMatomo/Admin/views/tracking.php:398
+msgid "Hide generated tracking code"
+msgstr "Ocultar el código de seguimiento generado"
+
+#: classes/WpMatomo/Admin/views/tracking.php:397
+msgid "Show generated tracking code"
+msgstr "Mostrar el código de seguimiento generado"
+
+#: classes/WpMatomo/Admin/views/tracking.php:346
+msgid "RSS feed campaign name"
+msgstr "Nombre de la campaña del feed RSS"
+
+#: classes/WpMatomo/Admin/views/tracking.php:329
+msgid "Enable to use a tracking pixel to track visitors that view posts in RSS feed viewers."
+msgstr "Activa para usar un píxel de seguimiento para rastrear a los visitantes que ven las entradas en los visores de feed RSS."
+
+#: classes/WpMatomo/Admin/views/tracking.php:197
+msgid "Here you can configure visit tracking to your liking. Alternatively, you can simply enable tracking, and just rely on the default settings."
+msgstr "Aquí puedes configurar el seguimiento de visitas a tu gusto. Alternativamente, puedes simplemente activar el seguimiento y confiar en los ajustes por defecto."
+
+#: classes/WpMatomo/Admin/TrackingSettings.php:296
+msgid "%1$sDefine your own tracking JavaScript by hand below%2$s, and Matomo will embed it into your website."
+msgstr "%1$sDefine manualmente tu propio JavaScript de seguimiento a continuación%2$s, y Matomo lo integrará en tu sitio web."
+
+#: classes/WpMatomo/Admin/views/tracking.php:420
+msgid "<noscript> code"
+msgstr "Código <noscript>"
+
+#: classes/WpMatomo/Admin/views/tracking.php:611
+msgid "Content tracking allows you to track interactions with pieces of content within your website."
+msgstr "El seguimiento de contenido te permite rastrear las interacciones con piezas de contenido dentro de tu sitio web."
+
+#: classes/WpMatomo/Admin/views/info.php:57
+msgid "Matomo will always cost you nothing to use, but if you'd like to support Matomo in a more meaningful way, take a look at our %1$spremium plugins%2$s."
+msgstr "Matomo siempre será gratuito, pero si quieres apoyar a Matomo de una forma más significativa, dale un vistazo a nuestros %1$scomplementos premium%2$s."
+
+#: classes/WpMatomo/Admin/views/get_started.php:93
+msgid "Once some data is tracked, your reports will soon appear!"
+msgstr "¡Una vez que se haya hecho el seguimiento de algunos datos, aparecerán pronto tus informes!"
+
+#: classes/WpMatomo/Admin/views/tracking.php:347
+msgid "The campaign name to use if RSS feed links are tracked as a campaign."
+msgstr "El nombre de la campaña que se utilizará si se siguen los enlaces de fuentes RSS como una campaña."
+
+#: classes/WpMatomo/Admin/TrackingSettings.php:294
+msgid "This is the recommended mode for most users."
+msgstr "Este es el modo recomendado para la mayoría de los usuarios."
+
+#: classes/WpMatomo/Admin/views/get_started.php:51
+msgid "To start getting relevant reports and insights, complete these steps:"
+msgstr "Para empezar a obtener informes y conocimientos relevantes, completa estos pasos:"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:242
+msgid "Enter a version to re-run updates from, eg, \"5.0.0\"."
+msgstr "Introduce una versión a partir de la cual volver a ejecutar las actualizaciones, por ejemplo, \"5.0.0\"."
+
+#: classes/WpMatomo/Admin/SystemReport.php:214
+#: classes/WpMatomo/Admin/SystemReport.php:226
+msgid "Matomo Update Error"
+msgstr "Error de actualización de Matomo"
+
+#: classes/WpMatomo/Admin/views/marketplace_setup_wizard.php:152
+#: classes/WpMatomo/Admin/views/marketplace_setup_wizard.php:169
+msgid "Loading marketplace..."
+msgstr "Cargando mercado..."
+
+#: classes/WpMatomo/Admin/views/marketplace.php:40
+msgid "Subscriptions"
+msgstr "Suscripciones"
+
+#: classes/WpMatomo/Admin/views/marketplace.php:36
+msgid "Install Plugins"
+msgstr "Instalar plugins"
+
+#: classes/WpMatomo/Admin/views/scheduled_tasks_failures.php:22
+msgid "Matomo Cron Error"
+msgstr "Error de cron de Matomo"
+
+#: classes/WpMatomo/Admin/views/scheduled_tasks_failures.php:25
+msgid "See error details in the Diagnostics page."
+msgstr "Consulta los detalles del error en la página de diagnóstico."
+
+#: classes/WpMatomo/Admin/views/marketplace_setup_wizard.php:162
+msgid "Activate"
+msgstr "Activar"
+
+#: classes/WpMatomo/Admin/views/marketplace_setup_wizard.php:134
+msgid "Go to plugins admin"
+msgstr "Ir a la administración de plugins"
+
+#: classes/WpMatomo/Admin/views/marketplace_setup_wizard.php:131
+msgid "Upload and install the plugin."
+msgstr "Sube e instala el plugin."
+
+#: classes/WpMatomo/Admin/views/marketplace.php:47
+msgid "Only WordPress network admins can see this page"
+msgstr "Solo los administradores de la red WordPress pueden ver esta página"
+
+#: classes/WpMatomo/Admin/views/marketplace.php:31
+msgid "Overview"
+msgstr "Resumen"
+
+#: classes/WpMatomo/Admin/views/marketplace_setup_wizard.php:111
+msgid "Setup the Matomo Marketplace in two easy steps"
+msgstr "Configura Matomo Marketplace en dos sencillos pasos"
+
+#: classes/WpMatomo/Admin/views/marketplace_setup_wizard.php:175
+msgid "To manage Matomo plugins from the Matomo Marketplace, the %1$sMatomo Marketplace for WordPress%2$s must be installed."
+msgstr "Para administrar los complementos de Matomo desde Matomo Marketplace, debe estar instalado %1$sMatomo Marketplace para WordPress%2$s."
+
+#: classes/WpMatomo/Admin/views/marketplace_setup_wizard.php:181
+msgid "Unfortunately, you do not appear to have the ability to upload plugin archives. Please ask your WordPress site administrator to complete this setup for you."
+msgstr "Lamentablemente, parece que no puedes cargar archivos de complementos. Solicita al administrador de tu sitio de WordPress que complete esta configuración."
+
+#: classes/WpMatomo/PluginAdminOverrides.php:32
+msgid "Note"
+msgstr "Nota"
+
+#: classes/WpMatomo/Admin/views/measurable_settings.php:43
+msgid "Plugin Settings for"
+msgstr "Ajustes del plugin para"
+
+#: classes/WpMatomo/Admin/views/measurable_settings.php:34
+msgid "Settings not loading?"
+msgstr "¿No se cargan los ajustes?"
+
+#: classes/WpMatomo/PluginAdminOverrides.php:34
+msgid "Change data deletion settings."
+msgstr "Cambiar los ajustes de borrado de datos."
+
+#: classes/WpMatomo/Admin/views/measurable_settings.php:36
+msgid "Click this link to open them in a new window."
+msgstr "Haz clic en este enlace para abrirlos en una ventana nueva."
+
+#: classes/WpMatomo/Admin/SystemReport.php:553
+msgid "warning"
+msgstr "advertencia"
+
+#: classes/WpMatomo/Admin/SystemReport.php:543
+msgid "Configured correctly"
+msgstr "Configurado correctamente"
+
+#: classes/WpMatomo/Admin/SystemReport.php:466
+#: classes/WpMatomo/Admin/SystemReport.php:542
+#: classes/WpMatomo/Admin/SystemReport.php:552
+msgid "PHP CLI configuration"
+msgstr "Configuración de PHP CLI"
+
+#: classes/WpMatomo/Admin/SystemReport.php:467
+msgid "Unexpected error"
+msgstr "Error inesperado"
+
+#: classes/WpMatomo/Admin/SystemReport.php:789
+#: classes/WpMatomo/Admin/SystemReport.php:795
+msgid "Supports Async Archiving"
+msgstr "Admite el archivado asincrónico"
+
+#: classes/WpMatomo/Admin/SystemReport.php:936
+msgid "YML files should not be accessible"
+msgstr "Los archivos YML no deberían ser accesibles"
+
+#: classes/WpMatomo/Admin/SystemReport.php:1688
+msgid "There is an error in your Matomo records. Please contact wordpress@matomo.org"
+msgstr "Hay un error en tus registros de Matomo. Comunícate con wordpress@matomo.org"
+
+#: classes/WpMatomo/Admin/SystemReport.php:1473
+msgid "At least %1$dMB recommended. Depending on your traffic %2$dMB or more may be needed."
+msgstr "Se recomienda un mínimo de %1$d MB. Dependiendo del tráfico, podrían necesitarse %2$d MB o más."
+
+#: classes/WpMatomo/Admin/SystemReport.php:1039
+msgid "It looks like MySQL is not available on CLI. Please read our FAQ on how to %s"
+msgstr "Parece que MySQL no está disponible en CLI. Consulta nuestras preguntas frecuentes sobre cómo usar %s"
+
+#: classes/WpMatomo/Admin/SystemReport.php:891
+msgid "It looks like there were no visits in the last %s days. This may be expected if tracking is disabled, you have not added the tracking code, or your website does not have many visitors in general and you exclude your own visits."
+msgstr "Parece que no hubo visitas en los últimos %s días. Esto puede ser normal si el seguimiento está desactivado, no agregaste el código de seguimiento, o si tu sitio web no recibe muchas visitas en general y excluyes tus propias visitas."
+
+#: classes/WpMatomo/Admin/SystemReport.php:1358
+msgid "Loaded"
+msgstr "Cargado"
+
+#: classes/WpMatomo/Admin/SystemReport.php:1950
+msgid "Matomo may work fine when using these plugins but there may be some issues. For more information %1$sSee %2$s"
+msgstr "Matomo puede funcionar correctamente con estos complementos, pero puede haber algunos problemas. Para obtener más información, %1$sconsulta %2$s"
+
+#: classes/WpMatomo/Admin/SystemReport.php:514
+msgid "MySQLi support"
+msgstr "Compatibilidad con MySQLi"
+
+#: classes/WpMatomo/Admin/SystemReport.php:1358
+msgid "Not loaded"
+msgstr "No cargado"
+
+#: classes/WpMatomo/Admin/SystemReport.php:498
+msgid "PHP CLI Version"
+msgstr "Versión de PHP CLI"
+
+#: classes/WpMatomo/Admin/SystemReport.php:1357
+msgid "PHP Maxmind DB extension"
+msgstr "Extensión PHP Maxmind DB"
+
+#: classes/WpMatomo/Admin/SystemReport.php:1396
+msgid "Supported"
+msgstr "Admitido"
+
+#: classes/WpMatomo/Admin/SystemReport.php:1391
+msgid "To be confirmed"
+msgstr "Por confirmar"
+
+#: classes/WpMatomo/Admin/SystemReport.php:1293
+msgid "URL"
+msgstr "URL"
+
+#: classes/WpMatomo/Admin/SystemReport.php:1359
+msgid "You may encounter %s"
+msgstr "Es posible que encuentres %s"
+
+#: classes/WpMatomo/Admin/SystemReport.php:508
+msgid "missing"
+msgstr "faltante"
+
+#: classes/WpMatomo/Admin/SystemReport.php:1022
+msgid "more info"
+msgstr "más información"
+
+#: classes/WpMatomo/Admin/SystemReport.php:1359
+msgid "the following problem"
+msgstr "el siguiente problema"
+
+#: classes/WpMatomo/Admin/Menu.php:204 classes/WpMatomo/Admin/Menu.php:205
+msgid "Import WP Statistics"
+msgstr "Importar estadísticas de WP"
+
+#: classes/WpMatomo/Admin/views/import_wp_statistics.php:30
+msgid "Install the WP-CLI"
+msgstr "Instalar WP-CLI"
+
+#: classes/WpMatomo/Admin/views/import_wp_statistics.php:35
+msgid "Run the command %1$s or depending on your set-up you may need to run it like this: %2$s."
+msgstr "Ejecuta el comando %1$s o, según tu configuración, es posible que debas ejecutarlo de esta manera: %2$s."
+
+#: classes/WpMatomo/Admin/views/import_wp_statistics.php:33
+msgid "Run the import"
+msgstr "Ejecutar la importación"
+
+#: classes/WpMatomo/Admin/views/import_wp_statistics.php:32
+msgid "The WP-CLI is the official WordPress client command line tool. Follow these installation instructions: %s."
+msgstr "WP-CLI es la herramienta oficial para la línea de comandos del cliente de WordPress. Sigue estas instrucciones de instalación: %s."
+
+#: classes/WpMatomo/Admin/views/tracking.php:294
+msgid "When a user is logged in to WordPress, track their &quot;User ID&quot;. You can select which field from the User's profile is tracked as the &quot;User ID&quot;."
+msgstr "Cuando un usuario inicia sesión en WordPress, se registra su &quot;ID de usuario&quot;. Puedes seleccionar qué campo del perfil del usuario se registra como &quot;ID de usuario&quot;."
+
+#: classes/WpMatomo/Admin/views/privacy_gdpr.php:80
+msgid "You have two options to embed the opt out iframe into your website:"
+msgstr "Tienes dos opciones para incrustar el iframe de no participación en tu sitio web:"
+
+#: classes/WpMatomo/Admin/views/tracking.php:642
+msgid "Custom consent screen"
+msgstr "Pantalla de consentimiento personalizada"
+
+#: classes/WpMatomo/Admin/CookieConsent.php:22
+msgid "Require cookie consent"
+msgstr "Requerir el consentimiento de las cookies"
+
+#: classes/WpMatomo/Admin/CookieConsent.php:23
+msgid "Require tracking consent"
+msgstr "Requerir el consentimiento de seguimiento"
+
+#: classes/WpMatomo/Admin/SystemReport.php:1676
+msgid "Some tables may be missing: %s"
+msgstr "Es posible que falten algunas tablas: %s"
+
+#: classes/WpMatomo/Admin/views/tracking.php:243
+msgid "Choose the currency which will be used in reports. This currency will be used if you have an ecommerce store or if you are using the Matomo goals feature and assign a monetary value to a goal."
+msgstr "Elige la moneda que se utilizará en los informes. La moneda se utilizará si tienes una tienda de comercio electrónico o si estás utilizando la característica de objetivos de Matomo y asignas un valor monetario a un objetivo."
+
+#: classes/WpMatomo/Admin/views/update_notice_clear_cache.php:14
+msgid "Settings have been updated successfully. In case you are using a caching plugin like WP-Rocket, W3 Total Cache, WP Super Cache, ... make sure to invalidate (also known as reset or clear or purge) the cache within this caching plugin for the changes to become effective on your website. Please note not every caching plugin has such a feature."
+msgstr "Los ajustes se han actualizado correctamente. En caso de que estés utilizando un plugin de almacenamiento en caché como WP-Rocket, W3 Total Cache, WP Super Cache, ... asegúrate de invalidar (también conocido como restablecer o vaciar o purgar) el caché dentro de este plugin de almacenamiento en caché para que los cambios sean efectivos  en tu web.  Ten en cuenta que no todos los plugins de almacenamiento en caché tienen esta característica."
+
+#: classes/WpMatomo/Admin/views/get_started.php:76
+msgid "Click here to optionally configure the tracking code to your liking (not required)."
+msgstr "Haz clic aquí para configurar opcionalmente el código de seguimiento a tu gusto (no es obligatorio)."
+
+#: classes/WpMatomo/Admin/views/get_started.php:75
+msgid "Tracking should be working now and you don't have to do anything else to set up tracking."
+msgstr "El seguimiento debería estar funcionando ahora y no tienes que hacer nada más para configurar el seguimiento."
+
+#: classes/WpMatomo/Admin/views/summary.php:46
+msgid "Matomo Tracking is not enabled. If you have added the Matomo tracking code in a different way, for example using a consent plugin, then you can ignore this message."
+msgstr "El seguimiento de Matomo no está activado.  Si has añadido el código de seguimiento de Matomo de una manera diferente, por ejemplo, utilizando un plugin de consentimiento, puedes ignorar este mensaje."
+
+#: classes/WpMatomo/Admin/views/tracking.php:790
+msgid "Tracker Debug Mode"
+msgstr "Modo de depuración del rastreador"
+
+#: classes/WpMatomo/Admin/views/info_multisite.php:56
+msgid "Matomo sites"
+msgstr "Sitios Matomo"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:236
+msgid "Force trigger a Matomo update in case it failed error"
+msgstr "Forzar la activación de una actualización de Matomo en caso de error"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:237
+msgid "Run Updater"
+msgstr "Ejecutar el actualizador"
+
+#: classes/WpMatomo/Admin/views/tracking.php:595
+msgid "Track JS errors"
+msgstr "Seguimiento de errores en JS"
+
+#: classes/WpMatomo/Admin/views/info_help.php:28
+msgid "Matomo for WordPress FAQs"
+msgstr "FAQ de Matomo para WordPress"
+
+#: classes/WpMatomo/Admin/views/info_help.php:32
+msgid "General FAQs"
+msgstr "FAQ general"
+
+#: classes/WpMatomo/Admin/views/tracking.php:241
+msgid "Currency"
+msgstr "Moneda"
+
+#: classes/WpMatomo/Admin/views/get_started.php:69
+msgid "By %1$sdisabling cookies in the tracking settings%2$s, you might not need to ask for any cookie or tracking consent if the GDPR or ePrivacy applies to you (%3$slearn more%4$s)."
+msgstr "Al %1$sdesactivar cookies en los ajustes de seguimiento%2$s podrías no tener que pedir consentimiento de cookies y seguimiento si se aplica a ti el RGPD o ePrivacy. %3$s(Aprende más)%4$s."
+
+#: classes/WpMatomo/Admin/SystemReport.php:1034
+msgid "Your PHP installation appears to be missing the MySQL extension which is required by WordPress."
+msgstr "Parece que a tu instalación de PHP le falta la extensión de MySQL, que es necesaria para WordPress."
+
+#: classes/WpMatomo/Admin/views/settings.php:32
+msgid "You are running Matomo in network mode."
+msgstr "Estás ejecutando Matomo en el modo de red."
+
+#: classes/WpMatomo/Admin/views/info_multisite.php:28
+msgid "The privacy settings have to be configured per site currently."
+msgstr "Los ajustes de privacidad tienen que ser configurados actualmente en cada sitio."
+
+#: classes/WpMatomo/Admin/views/summary.php:123
+msgid "Click to add this report to the WordPress admin dashboard"
+msgstr "Haz clic para añadir este informe al escritorio de administración de WordPress"
+
+#: classes/WpMatomo/Admin/views/summary.php:121
+msgid "Click to remove this report from the WordPress admin dashboard"
+msgstr "Haz clic para eliminar este informe del escritorio de administración de WordPress"
+
+#: classes/WpMatomo/Admin/views/summary.php:38
+msgid "Dashboard updated."
+msgstr "Escritorio actualizado."
+
+#: classes/WpMatomo/Admin/views/geolocation_settings.php:63
+msgid "MaxMind is configured."
+msgstr "MaxMind está configurado."
+
+#: classes/WpMatomo/Admin/views/access.php:60
+msgid "A user with role administrator automatically has the super user role."
+msgstr "Un usuario con el perfil de administrador automáticamente tiene el perfil de súper usuario."
+
+#: classes/WpMatomo/Admin/views/advanced_settings.php:63
+msgid "Delete all data on uninstall"
+msgstr "Borrar todos los datos al desinstalar"
+
+#: classes/WpMatomo/Admin/views/marketplace.php:166
+#: classes/WpMatomo/Admin/views/marketplace_setup_wizard.php:124
+msgid "Download"
+msgstr "Descarga"
+
+#: classes/WpMatomo/Admin/SystemReport.php:659
+msgid "Matomo Install Version"
+msgstr "Versión instalable de Matomo"
+
+#: classes/WpMatomo/Admin/views/tracking.php:634
+msgid "Force POST requests"
+msgstr "Forzar peticiones POST"
+
+#: classes/WpMatomo/Admin/views/tracking.php:635
+msgid "When enabled, Matomo will always use POST requests. This can be helpful should you experience HTTP 414 URI too long errors in your tracking code."
+msgstr "Cuando está activado, Matomo siempre utilizará peticiones POST. Esto puede ser de ayuda, por ejemplo, en el caso de que experimentes errores de cadenas largas URI 414 HTTP en tu código de seguimiento."
+
+#: classes/WpMatomo/Admin/GeolocationSettings.php:34
+msgid "Geolocation"
+msgstr "Geolocalización"
+
+#: classes/WpMatomo/Admin/Menu.php:190 classes/WpMatomo/Admin/Menu.php:191
+#: classes/WpMatomo/Admin/views/systemreport.php:86
+msgid "Diagnostics"
+msgstr "Diagnóstico"
+
+#: classes/WpMatomo/Admin/views/advanced_settings.php:53
+msgid "We detected you have the following IP address:"
+msgstr "Hemos detectado que tienes la siguiente dirección IP:"
+
+#: classes/WpMatomo/Admin/views/advanced_settings.php:45
+#: classes/WpMatomo/Admin/views/advanced_settings.php:48
+msgid "No value found"
+msgstr "No se ha encontrado ningún valor"
+
+#: classes/WpMatomo/Admin/views/advanced_settings.php:41
+msgid "Proxy IP headers"
+msgstr "Cabeceras IP de proxy"
+
+#: classes/WpMatomo/Admin/views/advanced_settings.php:36
+msgid "Advanced settings"
+msgstr "Ajustes avanzados"
+
+#: classes/WpMatomo/Admin/views/geolocation_settings.php:52
+msgid "MaxMind License Key"
+msgstr "Clave de licencia de MaxMind"
+
+#: classes/WpMatomo/Admin/views/geolocation_settings.php:24
+msgid "It looks like the MaxMind license key has a wrong format."
+msgstr "Parece que la clave de licencia MaxMind tiene un formato incorrecto."
+
+#: classes/WpMatomo/Admin/views/info_newsletter.php:43
+msgid "Subscribe"
+msgstr "Suscríbete"
+
+#: classes/WpMatomo/Admin/views/info_newsletter.php:39
+msgid "This service uses MadMimi."
+msgstr "Este servicio utiliza MadMimi."
+
+#: classes/WpMatomo/Admin/views/info_newsletter.php:21
+msgid "Thank you for signing up to our newsletter."
+msgstr "Gracias por suscribirte a nuestro boletín de noticias."
+
+#: classes/WpMatomo/Admin/views/access.php:72
+msgid "Want to redirect to the home page when not logged in?"
+msgstr "¿Quieres redirigir a la página de inicio cuando no se ha iniciado sesión?"
+
+#: classes/WpMatomo/Admin/AdvancedSettings.php:60
+#: classes/WpMatomo/Admin/views/tracking.php:372
+#: classes/WpMatomo/Admin/views/tracking.php:628
+msgid "Advanced"
+msgstr "Avanzado"
+
+#: classes/WpMatomo.php:176
+msgid "Matomo Analytics requires the uploads directory %s to be writable. Please make the directory writable for it to work."
+msgstr "Matomo Analytics requiere que el directorio de subidas %s sea grabable. Por favor, haz que el directorio se pueda escribir para que funcione."
+
+#: classes/WpMatomo/Admin/views/geolocation_settings.php:67
+msgid "Leave the field empty and click on \"Save Changes\" to configure the default DB-IP database."
+msgstr "Deja el campo vacío y haz clic en \"Guardar cambios\" para configurar la base de datos DB-IP predeterminada."
+
+#: classes/WpMatomo/ScheduledTasks.php:61
+msgid "Monthly"
+msgstr "Mensualmente"
+
+#: classes/WpMatomo/Admin/views/info.php:43
+msgid ""
+"Matomo is a collaborative project brought to you by %1$sMatomo team%2$s members as well as many other contributors around the globe. If you like Matomo,\n"
+"        %3$splease give us a review%4$s and spread the word about us."
+msgstr "Matomo es un proyecto colaborativo creado para ti por los miembros del %1$sEquipo de Matomo%2$s, así como muchos otros colaboradores de todo el mundo. Si te gusta Matomo, %3$sdéjanos una reseña%4$s y corre la voz sobre nosotros."
+
+#: classes/WpMatomo/Admin/views/advanced_settings.php:57
+msgid "Should your IP address not match the above value, your WordPress might be behind a proxy and you may need to select a different HTTP header depending on which of the values on the left shows your correct IP address."
+msgstr "Si tu dirección IP no coincide con el valor anterior, tu WordPress podría estar detrás de un proxy y es posible que necesites seleccionar una cabecera HTTP diferente dependiendo de cuál de los valores de la izquierda muestre tu dirección IP correcta."
+
+#: classes/WpMatomo/Admin/views/advanced_settings.php:55
+msgid "To compare this value with your actual IP address %1$splease click here%2$s."
+msgstr "%1$sHaz clic aquí%2$s para comparar este valor con tu dirección IP real."
+
+#: classes/WpMatomo/Admin/views/geolocation_settings.php:68
+msgid "When configured, your WordPress will send an HTTP request to a MaxMind server to download an approx. 60MB database and store it in your \"wp-content/uploads/matomo\" directory."
+msgstr "Cuando se esté configurado, tu WordPress enviará una solicitud HTTP a un servidor de MaxMind para descargar una base de datos de aprox. 60MB y almacenarla en tu directorio \"wp-content/uploads/matomo\"."
+
+#: classes/WpMatomo/Admin/views/geolocation_settings.php:41
+msgid "To use MaxMind instead of the default DB-IP geolocation database %1$s get a MaxMind license key%2$s and then configure this key below."
+msgstr "Para utilizar MaxMind en lugar de la base de datos de geolocalización DB-IP predeterminada %1$s, obtén una clave de licencia de MaxMind %2$s y luego configura esa clave aquí abajo."
+
+#: classes/WpMatomo/Admin/views/geolocation_settings.php:37
+msgid "To detect the location of a visitor, the IP address of a visitor is looked up in a so called geolocation database. This is automatically taken care of for you. However, the freely available database DB-IP we are using is sometimes less accurate than other freely available geolocation databases. This applies to the free and paid version of DB-IP. An alternative geolocation database is called MaxMind which has a free and a paid version as well. Because of GDPR we cannot configure this database automatically for you."
+msgstr "Para detectar la ubicación de un visitante, su dirección IP se busca en una base de datos de geolocalización. Esto se ocupa de todo por ti. De todas formas, las bases de datos gratuita DB-IP disponible que utilizamos es, a veces, menos precisa que otras disponibles. Esto se aplica tanto a la versión gratuita como a la de pago de DB-IP. Una base de datos de geolocalización alternativa se llama MaxMind, que tiene una versión gratuita y también otra de pago. Debido al RGPD, no podemos configurar por ti esta base de datos automáticamente."
+
+#: classes/WpMatomo/Admin/views/geolocation_settings.php:34
+msgid "On this page you can configure how Matomo detects the locations of your visitors."
+msgstr "En esta página puedes configurar cómo detecta Matomo las ubicaciones de tus visitantes."
+
+#: classes/WpMatomo/Admin/views/info_newsletter.php:40
+msgid "Learn more about it on our %1$sPrivacy Policy page%2$s."
+msgstr "Obtén más información al respecto en nuestra %1$spágina de política de privacidad%2$s."
+
+#: classes/WpMatomo/Admin/views/info_newsletter.php:38
+msgid "Subscribe to our newsletter to receive regular information about Matomo, web analytics, and privacy. You can unsubscribe from it any time."
+msgstr "Suscríbete a nuestro boletín de noticias para recibir información regular sobre Matomo, análitica web y privacidad. Puedes darte de baja de ella en cualquier momento."
+
+#: classes/WpMatomo/views/referral.php:20
+msgid "Rate Matomo"
+msgstr "Valora Matomo"
+
+#: classes/WpMatomo/views/referral.php:16
+msgid "Like Matomo? We would really appreciate if you took 1 minute to rate us."
+msgstr "¿Te gusta Matomo? Te agradeceríamos si inviertes 1 minuto en valorarnos."
+
+#: classes/WpMatomo/Admin/views/info.php:93
+msgid "Developers"
+msgstr "Desarrolladores"
+
+#: classes/WpMatomo/Admin/AccessSettings.php:41
+msgid "Access"
+msgstr "Acceso"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:312
+msgid "If you experience any issue in Matomo, it is always a good idea to first check your webserver logs (if possible) for any errors."
+msgstr "Si experimentas algún problema en Matomo, siempre es una buena idea comprobar primero los registros del servidor web (si es posible) en busca de errores."
+
+#: classes/WpMatomo/Admin/views/systemreport.php:255
+msgid "Sync all sites (blogs)"
+msgstr "Sincronizar todos los sitios (blogs)"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:231
+#: classes/WpMatomo/Admin/views/systemreport.php:253
+msgid "Sites / blogs are synced automatically. If for some reason Matomo is not showing up for a specific blog, then triggering a manual sync may help to fix this issue immediately or it may show which error prevents the automatic syncing."
+msgstr "Los sitios / blogs se sincronizan automáticamente. Si por alguna razón Matomo no aparece para un blog específico, hacer una sincronización manual puede ayudar a solucionar este problema inmediatamente o puede mostrar qué error impide la sincronización automática."
+
+#: classes/WpMatomo/Admin/views/systemreport.php:227
+msgid "Sync users"
+msgstr "Sincronizar usuarios"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:226
+#: classes/WpMatomo/Admin/views/systemreport.php:249
+msgid "Users are synced automatically. If for some reason a user cannot access Matomo pages even though the user has the permission, then triggering a manual sync may help to fix this issue immediately or it may show which error prevents the automatic syncing."
+msgstr "Los usuarios se sincronizan automáticamente. Si por alguna razón un usuario no puede acceder a las páginas de Matomo aunque el usuario tenga el permiso, hacer una sincronización manual puede ayudar a solucionar este problema inmediatamente o puede mostrar qué error impide la sincronización automática."
+
+#: classes/WpMatomo/Admin/views/systemreport.php:212
+msgid "Removes all stored Matomo logs that are shown in the system report"
+msgstr "Elimina todos los registros de Matomo almacenados que se muestran en el informe del sistema"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:206
+msgid "Will reset / empty the Matomo cache which can be helpful if something is not working as expected for example after an update."
+msgstr "Se restablecerá / vaciará la caché de Matomo, puede ser útil si algo no está funcionando como se espera, por ejemplo, después de una actualización."
+
+#: classes/WpMatomo/Admin/views/systemreport.php:101
+msgid "Copy system report"
+msgstr "Copiar informe del sistema"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:97
+msgid "Copy the below info in case our support team asks you for this information:"
+msgstr "Copia la siguiente información en caso de que nuestro equipo de soporte te la pida:"
+
+#: classes/WpMatomo/Admin/views/summary.php:54
+msgid "Reports for today are only refreshed approximately every hour through the WordPress cronjob."
+msgstr "Los informes diarios sólo se actualizan, aproximadamente, cada hora a través del cronjob de WordPress."
+
+#: classes/WpMatomo/Admin/views/privacy_gdpr.php:96
+msgid "Example"
+msgstr "Ejemplo"
+
+#: classes/WpMatomo/Admin/views/privacy_gdpr.php:73
+msgid "GDPR tools"
+msgstr "Herramientas RGPD"
+
+#: classes/WpMatomo/Admin/views/privacy_gdpr.php:67
+msgid "Asking for consent"
+msgstr "Pedir consentimiento"
+
+#: classes/WpMatomo/Admin/views/marketplace.php:58
+msgid "Discover new functionality for your Matomo"
+msgstr "Descubre nuevas funcionalidades para tu Matomo"
+
+#: classes/WpMatomo/Admin/views/summary.php:90
+msgid "You can embed this report on any page using the shortcode:"
+msgstr "Puedes incrustar este informe en cualquier página utilizando el shortcode:"
+
+#: classes/WpMatomo/Admin/views/info_help.php:50
+msgid "Click here if you are having Trouble with Matomo"
+msgstr "Haz clic aquí si tienes problemas con Matomo"
+
+#: classes/WpMatomo/Admin/views/info_help.php:44
+msgid "Support Plans"
+msgstr "Planes de soporte"
+
+#: classes/WpMatomo/Admin/views/info_help.php:37
+msgid "Get help directly from the community of Matomo users"
+msgstr "Obtén ayuda directamente de la comunidad de usuarios de Matomo"
+
+#: classes/WpMatomo/Admin/views/info_help.php:16
+msgid "How can we help?"
+msgstr "¿Cómo podemos ayudarte?"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:318
+msgid "Having performance issues?"
+msgstr "¿Tienes problemas de rendimiento?"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:311
+msgid "Before you create an issue"
+msgstr "Antes de crear un problema"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:305
+msgid "How do I manually delete or reset all Matomo for WordPress data?"
+msgstr "¿Cómo elimino o restablezco manualmente todos los datos de Matomo para WordPress?"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:297
+msgid "I cannot open the Matomo Reporting, Admin, or Tag Manager page, how do I troubleshoot it?"
+msgstr "No puedo abrir la página Matomo Reporting, Admin o Tag Manager, ¿cómo puedo solucionarlo?"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:293
+msgid "Matomo is not showing any statistics / reports, how do I fix it?"
+msgstr "Matomo no muestra ninguna estadística / informe, ¿cómo lo arreglo?"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:250
+msgid "Sync all users across sites / blogs"
+msgstr "Sincronizar todos los usuarios entre sitios / blogs"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:213
+msgid "Clear system report logs"
+msgstr "Borrar registros de informes del sistema"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:202
+msgid "Archive reports"
+msgstr "Informes de archivo"
+
+#: classes/WpMatomo/Admin/views/summary.php:59
+msgid "View full reporting"
+msgstr "Ver informes completos"
+
+#: classes/WpMatomo/Admin/views/privacy_gdpr.php:93
+msgid "By default the language is detected automatically based on the user's browser"
+msgstr "De forma predeterminada, el idioma se detecta automáticamente en función del navegador del usuario"
+
+#: classes/WpMatomo/Admin/views/privacy_gdpr.php:90
+msgid "You can use these short code options:"
+msgstr "Puedes utilizar estas opciones de shortcode:"
+
+#: classes/WpMatomo/Admin/views/privacy_gdpr.php:60
+msgid "Configure data retention"
+msgstr "Configurar la retención de datos"
+
+#: classes/WpMatomo/Admin/views/privacy_gdpr.php:57
+msgid "Anonymise data and IP addresses"
+msgstr "Anonimizar datos y direcciones IP"
+
+#: classes/WpMatomo/Admin/views/privacy_gdpr.php:52
+msgid "Although Matomo Analytics is a web analytics software that has a purpose to track user activity on your website, we take privacy very seriously."
+msgstr "Aunque Matomo Analytics es un software de analítica web que tiene el propósito de rastrear la actividad del usuario en tu web, nos tomamos la privacidad muy en serio."
+
+#: classes/WpMatomo/Admin/views/privacy_gdpr.php:50
+msgid "Ways Matomo protects the privacy of your users and customers"
+msgstr "Formas en que Matomo protege la privacidad de tus usuarios y clientes"
+
+#: classes/WpMatomo/Admin/views/privacy_gdpr.php:26
+msgid "One of Matomo's guiding principles: respecting privacy"
+msgstr "Uno de los principios rectores de Matomo: respetar la privacidad"
+
+#: classes/WpMatomo/Admin/views/info.php:29
+msgid "High traffic websites"
+msgstr "Sitios de alto tráfico"
+
+#: classes/WpMatomo/Admin/views/info.php:39
+msgid "Support the project"
+msgstr "Apoyar el proyecto"
+
+#: classes/WpMatomo/Admin/views/tracking.php:549
+msgid "Define all file types for download tracking"
+msgstr "Definir todos los tipos de archivos para el seguimiento de descargas"
+
+#: classes/WpMatomo/Admin/views/tracking.php:765
+msgid "Add data-cfasync=false"
+msgstr "Añadir data-cfasync=false"
+
+#: classes/WpMatomo/Admin/views/tracking.php:289
+msgid "WP User ID"
+msgstr "ID de usuario de WP"
+
+#: classes/WpMatomo/Admin/views/tracking.php:473
+msgid "Session timeout (seconds)"
+msgstr "Tiempo de espera de sesión (segundos)"
+
+#: classes/WpMatomo/Admin/views/tracking.php:465
+msgid "Visitor timeout (seconds)"
+msgstr "Tiempo de espera para visitantes (segundos)"
+
+#: classes/WpMatomo/Admin/views/tracking.php:455
+msgid "Limit cookie lifetime"
+msgstr "Límite de duración de la cookie"
+
+#: classes/WpMatomo/Admin/views/tracking.php:447
+msgid "Disable cookies"
+msgstr "Desactivar cookies"
+
+#: classes/WpMatomo/Admin/views/tracking.php:537
+msgid "Add new file types for download tracking"
+msgstr "Añadir nuevos tipos de archivos para el seguimiento de las descargas"
+
+#: classes/WpMatomo/Admin/views/tracking.php:608
+msgid "Track all content blocks"
+msgstr "Realizar seguimiento de todos los bloques de contenido"
+
+#: classes/WpMatomo/Admin/views/tracking.php:672
+msgid "Through WordPress Rest API (slower)"
+msgstr "A través de la Rest API de WordPress (más lento)"
+
+#: classes/WpMatomo/Admin/views/tracking.php:669
+msgid "Endpoint for JavaScript tracker"
+msgstr "Endpoint del tracker de JavaScript"
+
+#: classes/WpMatomo/Admin/views/tracking.php:659
+msgid "Through WordPress Rest API"
+msgstr "A través de la Rest API de WordPress"
+
+#: classes/WpMatomo/Admin/views/tracking.php:656
+msgid "Endpoint for HTTP Tracking API"
+msgstr "Endpoint para la API de seguimiento HTTP"
+
+#: classes/WpMatomo/Admin/views/tracking.php:714
+msgid "Noscript code"
+msgstr "Código Noscript"
+
+#: classes/WpMatomo/Admin/views/tracking.php:757
+msgid "Choose whether the JavaScript code is added to the footer or the header."
+msgstr "Elige si el código JavaScript se añade al pie de página o en la cabecera."
+
+#: classes/WpMatomo/Admin/views/tracking.php:752
+msgid "JavaScript code position"
+msgstr "Posición del código JavaScript"
+
+#: classes/WpMatomo/Admin/views/tracking.php:403
+#: classes/WpMatomo/Admin/views/tracking.php:698
+msgid "Tracking code"
+msgstr "Código de seguimiento"
+
+#: classes/WpMatomo/Admin/views/access.php:63
+msgid "Learn about the differences between these Matomo roles:"
+msgstr "Aprende las diferencias entre estos roles de Matomo:"
+
+#: classes/WpMatomo/Admin/views/access.php:32
+msgid "Matomo Role"
+msgstr "Rol de Matomo"
+
+#: classes/WpMatomo/Admin/views/access.php:31
+msgid "WordPress Role"
+msgstr "Rol de WordPress"
+
+#: classes/WpMatomo/Admin/views/access.php:23
+msgid "Manage which roles can view and manage your reporting data."
+msgstr "Gestiona qué roles pueden ver y administrar los informes de datos."
+
+#: classes/WpMatomo/Admin/views/settings.php:49
+msgid "Matomo Admin"
+msgstr "Matomo Admin"
+
+#: classes/WpMatomo/Admin/views/get_started.php:54
+msgid "Update your privacy page"
+msgstr "Actualiza tu página de privacidad"
+
+#: classes/WpMatomo/Admin/views/get_started.php:36
+msgid "Start getting a full picture of your visitors"
+msgstr "Comienza a obtener una imagen completa de tus visitantes"
+
+#: classes/WpMatomo/Admin/views/exclusion_settings.php:57
+msgid "Tracking filter"
+msgstr "Filtro de seguimiento"
+
+#: classes/WpMatomo/Admin/views/exclusion_settings.php:52
+msgid "Configure exclusions."
+msgstr "Configurar exclusiones."
+
+#: classes/WpMatomo/Admin/views/info_shared.php:29
+msgid "Easy installation and configuration"
+msgstr "Fácil instalación y configuración"
+
+#: classes/WpMatomo/Admin/views/info_shared.php:28
+msgid "No data limits or sampling whatsoever"
+msgstr "Sin límites de datos ni muestreo alguno"
+
+#: classes/WpMatomo/Admin/views/info_shared.php:27
+msgid "Superb user privacy protection"
+msgstr "Excelente protección de la privacidad del usuario"
+
+#: classes/WpMatomo/Admin/views/info_shared.php:25
+msgid "100% data ownership, no one else can see your data"
+msgstr "Propiedad del 100% de los datos, nadie más puede ver tus datos"
+
+#: classes/WpMatomo/Admin/views/info_multisite.php:53
+msgid "Sign up for a free Matomo Cloud trial"
+msgstr "Apúntate para obtener una prueba gratuita de Matomo Cloud"
+
+#: classes/WpMatomo/Admin/views/info_multisite.php:51
+msgid "Don't want all the hassle of maintaining a Matomo?"
+msgstr "¿No quieres tomarte la molestia de mantener un Matomo?"
+
+#: classes/WpMatomo/Admin/views/info_multisite.php:33
+msgid "Managing many sites?"
+msgstr "¿Administras muchos sitios?"
+
+#: classes/WpMatomo/Admin/views/info_multisite.php:30
+msgid "Matomo is not network enabled"
+msgstr "Matomo no está habilitado para la red"
+
+#: classes/WpMatomo/Admin/views/info_multisite.php:24
+msgid "Matomo is network enabled"
+msgstr "Matomo está habilitado para la red"
+
+#: classes/WpMatomo/Admin/SystemReport.php:1948
+msgid "Not compatible plugins"
+msgstr "Plugins no compatibles"
+
+#: classes/WpMatomo/Admin/SystemReport.php:780
+msgid "Optional checks"
+msgstr "Comprobaciones opcionales"
+
+#: classes/WpMatomo/Admin/SystemReport.php:636
+msgid "Matomo System Check"
+msgstr "Comprobación del sistema Matomo"
+
+#: classes/WpMatomo/Admin/views/tracking.php:818
+msgid "JavaScript tracking code"
+msgstr "Código de seguimiento de JavaScript"
+
+#: classes/WpMatomo/Admin/views/tracking.php:742
+msgid "https (SSL)"
+msgstr "https (SSL)"
+
+#: classes/WpMatomo/Admin/views/tracking.php:741
+msgid "Disabled (default)"
+msgstr "Desactivado (predeterminado)"
+
+#: classes/WpMatomo/PrivacyBadge.php:38
+msgid "Your privacy protected! This website uses Matomo."
+msgstr "¡Tu privacidad queda protegida! Esta web utiliza Matomo."
+
+#: classes/WpMatomo/Admin/views/tracking.php:768
+msgid "See %1$sCloudFlare Knowledge Base%2$s."
+msgstr "Consulta la %1$sbase de conocimiento de CloudFlare%2$s."
+
+#: classes/WpMatomo/Admin/views/tracking.php:318
+#: classes/WpMatomo/Admin/views/tracking.php:597
+msgid "See %1$sMatomo FAQ%2$s."
+msgstr "Ver las %1$spreguntas frecuentes de Matomo%2$s."
+
+#: classes/WpMatomo/Admin/views/tracking.php:305
+#: classes/WpMatomo/Admin/views/tracking.php:337
+#: classes/WpMatomo/Admin/views/tracking.php:367
+#: classes/WpMatomo/Admin/views/tracking.php:499
+#: classes/WpMatomo/Admin/views/tracking.php:512
+#: classes/WpMatomo/Admin/views/tracking.php:552
+#: classes/WpMatomo/Admin/views/tracking.php:611
+msgid "See %1$sMatomo documentation%2$s."
+msgstr "Consulta la %1$sdocumentación de Matomo%2$s."
+
+#: classes/WpMatomo/Admin/views/info_multisite.php:53
+msgid "We can migrate all your data onto our Cloud for free. 100% data ownership guaranteed."
+msgstr "Podemos migrar todos tus datos a nuestra nube de forma gratuita. Propiedad de datos 100% garantizada."
+
+#: classes/WpMatomo/Admin/SystemReport.php:751
+msgid "Below dates are shown in blog timezone"
+msgstr "Las fechas a continuación se muestran en la zona horaria del blog"
+
+#: classes/WpMatomo/Admin/SystemReport.php:749
+msgid "Blog time"
+msgstr "Hora del blog"
+
+#. Plugin Name of the plugin
+#: matomo.php
+msgid "Matomo Analytics - Ethical Stats. Powerful Insights."
+msgstr "Matomo Analytics - Estadísticas éticas. Insigths potentes."
+
+#: classes/WpMatomo/Annotations.php:75
+msgid "Published:"
+msgstr "Publicado:"
+
+#. Author of the plugin
+#: matomo.php
+msgid "Matomo"
+msgstr "Matomo"
+
+#. Author URI of the plugin
+#: matomo.php
+msgid "https://matomo.org"
+msgstr "https://matomo.org"
+
+#: classes/WpMatomo/Admin/PrivacySettings.php:32
+msgid "Privacy & GDPR"
+msgstr "Privacidad y RGPD"
+
+#: classes/WpMatomo/Admin/ExclusionSettings.php:36
+msgid "Exclusions"
+msgstr "Exclusiones"
+
+#: classes/WpMatomo.php:227 classes/WpMatomo/Admin/Menu.php:154
+#: classes/WpMatomo/Admin/Menu.php:155
+#: classes/WpMatomo/Admin/views/settings.php:26
+msgid "Settings"
+msgstr "Ajustes"
+
+#: classes/WpMatomo/Admin/SystemReport.php:160
+msgid "Matomo Archive Error"
+msgstr "Error de archivo de Matomo"
+
+#: classes/WpMatomo/Admin/SystemReport.php:446
+#: classes/WpMatomo/Admin/views/advanced_settings.php:68
+#: classes/WpMatomo/Admin/views/systemreport.php:157
+msgid "Yes"
+msgstr "Sí"
+
+#: classes/WpMatomo/Admin/SystemReport.php:446
+#: classes/WpMatomo/Admin/views/systemreport.php:159
+msgid "No"
+msgstr "No"
+
+#: classes/WpMatomo/Admin/SystemReport.php:576
+msgid "Matomo Plugin Version"
+msgstr "Versión del plugin Matomo"
+
+#: classes/WpMatomo/Admin/SystemReport.php:630
+msgid "Matomo Version"
+msgstr "Versión de Matomo"
+
+#: classes/WpMatomo/Admin/SystemReport.php:743
+msgid "Server time"
+msgstr "Hora del servidor"
+
+#: classes/WpMatomo/Admin/SystemReport.php:648
+msgid "Matomo Blog idSite"
+msgstr "idSite del blog de Matomo"
+
+#: classes/WpMatomo/Admin/SystemReport.php:774
+msgid "Mandatory checks"
+msgstr "Comprobaciones obligatorias"
+
+#: classes/WpMatomo/Admin/CookieConsent.php:21
+#: classes/WpMatomo/Admin/SystemReport.php:1046
+msgid "None"
+msgstr "Ninguno"
+
+#: classes/WpMatomo/Admin/SystemReport.php:1124
+msgid "Unknown"
+msgstr "Desconocido"
+
+#: classes/WpMatomo/Admin/SystemReport.php:1722
+msgid "Failed to detect granted permissions"
+msgstr "Hubo un fallo al detectar los permisos concedidos"
+
+#: plugins/WordPress/WordPress.php:158
+msgid "Alternatively, simply go to \"Tracking Settings\" in your WordPress Admin and select \"Tag Manager\" as tracking mode or choose \"Manually\" and paste the above code into the tracking code field."
+msgstr "También puedes ir a \"Ajustes de seguimiento\" en tu escritorio de WordPress y seleccionar \"Tag Manager\" como modo de seguimiento o elegir \"Manualmente\" y pegar el código anterior en el campo de código de seguimiento."
+
+#: classes/WpMatomo/Report/Renderer.php:94
+msgid "Report %s not found"
+msgstr "No se ha encontrado el informe %s"
+
+#: classes/WpMatomo/Admin/views/info_help.php:45
+msgid "Let our experienced team assist you online on how to best utilise Matomo"
+msgstr "Deja que nuestro experimentado equipo te ayude online a utilizar mejor Matomo"
+
+#: classes/WpMatomo/Admin/views/info_help.php:41
+msgid "Learn about commonly used terms to make the most of Matomo Analytics"
+msgstr "Aprende los términos más comunes para sacarle el máximo provecho a Matomo Analytics"
+
+#: classes/WpMatomo/Admin/views/info_help.php:40
+msgid "Glossary"
+msgstr "Glosario"
+
+#: classes/WpMatomo/Admin/views/info_help.php:36
+msgid "Forums"
+msgstr "Foros"
+
+#: classes/WpMatomo/Admin/views/info_help.php:29
+#: classes/WpMatomo/Admin/views/info_help.php:33
+msgid "Get answers to frequently asked questions"
+msgstr "Obtén respuestas a las preguntas más frecuentes"
+
+#: classes/WpMatomo/Admin/views/info_help.php:25
+msgid "Learn how to configure Matomo and how to effectively analyse your data"
+msgstr "Aprende a configurar Matomo y cómo analizar eficazmente tus datos"
+
+#: classes/WpMatomo/Admin/views/info_help.php:24
+msgid "User guides"
+msgstr "Guías de usuario"
+
+#: classes/WpMatomo/Admin/views/info.php:97
+msgid "Credits"
+msgstr "Reconocimientos"
+
+#: classes/WpMatomo/Admin/views/info.php:91
+msgid "Blog"
+msgstr "Blog"
+
+#: classes/WpMatomo/Admin/views/tracking.php:755
+msgid "Header"
+msgstr "Cabecera"
+
+#: classes/WpMatomo/Admin/views/access.php:92
+msgid "Capabilities"
+msgstr "Capacidades"
+
+#: classes/WpMatomo/Admin/views/access.php:69
+msgid "Admin"
+msgstr "Admin"
+
+#: classes/WpMatomo/Admin/views/get_started.php:91
+#: classes/WpMatomo/Admin/views/import_wp_statistics.php:37
+msgid "Done"
+msgstr "Hecho"
+
+#: classes/WpMatomo/Admin/TrackingSettings.php:287
+#: classes/WpMatomo/Admin/views/tracking.php:288
+#: classes/WpMatomo/Admin/views/tracking.php:607
+msgid "Disabled"
+msgstr "Desactivado"
+
+#: classes/WpMatomo/Admin/TrackingSettings.php:52
+msgid "Tracking"
+msgstr "Seguimiento"
+
+#: classes/WpMatomo/Admin/views/advanced_settings.php:45
+#: classes/WpMatomo/Admin/views/tracking.php:658
+#: classes/WpMatomo/Admin/views/tracking.php:671
+#: classes/WpMatomo/Site/Sync.php:173
+msgid "Default"
+msgstr "Por defecto"
+
+#: classes/WpMatomo/Admin/views/info_help.php:49
+#: classes/WpMatomo/Admin/views/systemreport.php:194
+msgid "Troubleshooting"
+msgstr "Solución de problemas"
+
+#: classes/WpMatomo/Admin/views/tracking.php:291
+msgid "Username"
+msgstr "Nombre de usuario"
+
+#: classes/WpMatomo/Admin/views/tracking.php:290
+msgid "Email Address"
+msgstr "Dirección de correo electrónico"
+
+#: classes/WpMatomo/Admin/views/access.php:51
+#: classes/WpMatomo/Admin/views/advanced_settings.php:118
+#: classes/WpMatomo/Admin/views/exclusion_settings.php:159
+#: classes/WpMatomo/Admin/views/geolocation_settings.php:75
+#: classes/WpMatomo/Admin/views/tracking.php:58
+msgid "Save Changes"
+msgstr "Guardar cambios"
+
+#: classes/WpMatomo/Admin/SystemReport.php:850
+#: classes/WpMatomo/Admin/SystemReport.php:1321
+#: classes/WpMatomo/Admin/SystemReport.php:1731
+#: classes/WpMatomo/Admin/views/access.php:74
+#: classes/WpMatomo/Admin/views/advanced_settings.php:74
+#: classes/WpMatomo/Admin/views/marketplace.php:152
+#: classes/WpMatomo/Admin/views/marketplace.php:154
+#: classes/WpMatomo/Admin/WhatsNewNotifications.php:297
+msgid "Learn more"
+msgstr "Saber más"
+
+#: classes/WpMatomo/Admin/SystemReport.php:1730
+msgid "Error"
+msgstr "Error"
+
+#: classes/WpMatomo/Admin/views/info_shared.php:15
+msgid "About"
+msgstr "Acerca de"
+
+#: classes/WpMatomo/Admin/SafeModeMenu.php:47
+#: classes/WpMatomo/Admin/SafeModeMenu.php:48
+msgid "System Report"
+msgstr "Informe del sistema"
+
+#: classes/WpMatomo/Admin/Menu.php:110 classes/WpMatomo/Admin/Menu.php:111
+#: classes/WpMatomo/Admin/views/summary.php:51
+msgid "Summary"
+msgstr "Resumen"
+
+#: classes/WpMatomo/Admin/views/tracking.php:754
+msgid "Footer"
+msgstr "Pie de página"
+
+#: classes/WpMatomo.php:225 classes/WpMatomo/Admin/Menu.php:83
+#: classes/WpMatomo/Admin/Menu.php:84
+msgid "Get Started"
+msgstr "Primeros pasos"
+
+#: classes/WpMatomo/Admin/SystemReport.php:435
+msgid "%s does not exist. "
+msgstr "%s no existe. "
+
+#: classes/WpMatomo/Admin/SystemReport.php:441
+msgid "%s is not writable. "
+msgstr "No se puede escribir en %s. "
+
+#: classes/WpMatomo/Admin/SystemReport.php:445
+msgid "%s exists and is writable."
+msgstr "%s existe y se puede escribir el él."
+
+#: classes/WpMatomo/Admin/views/systemreport.php:322
+msgid "You may want to disable %1$s in your %2$s and set up an actual cronjob and %3$scheck out our recommended server sizing%4$s."
+msgstr "Es posible que quieras desactivar %1$s en tu %2$s y configurar un cronjob real y %3$sconsultar nuestras recomendaciones sobre escalado del servidor%4$s."
+
+#: classes/WpMatomo/Admin/views/systemreport.php:314
+msgid "You may also want to enable %1$s."
+msgstr "También es posible que quieras activar %1$s."
+
+#: classes/WpMatomo/Admin/SystemReport.php:1737
+msgid "OK"
+msgstr "OK"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:220
+msgid "Install/Update Geo-IP DB"
+msgstr "Instalar/Actualizar la base de datos de Geo-IP"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:219
+msgid "Updates the geolocation database which is used to detect the location (city/region/country) of visitors. This task is performed automatically. If the geolocation DB is not loaded or updated, you may need to trigger it manually to find the error which is causing it."
+msgstr "Actualiza la base de datos de geolocalización que se utiliza para detectar la ubicación (ciudad/región/país) de los visitantes. Esta tarea se realiza automáticamente. Si la base de datos de geolocalización no está cargada o actualizada, es posible que debas activarla manualmente para encontrar el error que lo está causando."
+
+#: classes/WpMatomo/Admin/views/systemreport.php:207
+msgid "Clear Matomo cache"
+msgstr "Borrar la caché de Matomo"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:201
+msgid "If reports show no data even though they should, you may try to see if report generation works when manually triggering the report generation."
+msgstr "Si los informes no muestran datos aunque debieran hacerlo, puedes intentar ver si la generación de informes funciona lanzándola manualmente."
+
+#: classes/WpMatomo/Admin/views/privacy_gdpr.php:64
+msgid "see below for the shortcode"
+msgstr "consulta lo siguiente para el shortcode"
+
+#: classes/WpMatomo/Admin/views/summary.php:95
+msgid "Click to view the report in detail"
+msgstr "Haz clic para ver el informe detallado"
+
+#: classes/WpMatomo/Admin/SystemReport.php:1321
+msgid "It looks like you are maybe using a custom WordPress content directory. The Matomo reporting/admin pages might not work. You may be able to workaround this."
+msgstr "Parece estás utilizando un directorio de contenido de WordPress personalizado. Es posible que las páginas de informes/administración de Matomo no funcionen. Probablemente puedas resolver esto."
+
+#: classes/WpMatomo/Admin/views/systemreport.php:315
+msgid "To debug issues that happen in the background, for example report generation during a cronjob, you might also want to enable %1$s."
+msgstr "Para depurar los problemas que se producen en segundo plano, por ejemplo, la generación de informes durante un cronjob, es posible que también quieras activar %1$s."
+
+#: classes/WpMatomo/Admin/views/systemreport.php:308
+msgid "View all FAQs"
+msgstr "Ver todas las preguntas frequentes"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:301
+msgid "I have an issue with the plugin, how do I troubleshoot and enable debug mode?"
+msgstr "Tengo un problema con el plugin, ¿cómo puedo solucionar problemas y activar el modo de depuración?"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:288
+msgid "Popular Troubleshooting FAQs"
+msgstr "Preguntas frecuentes comunes"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:232
+msgid "Sync site (blog)"
+msgstr "Sincronizar sitio (blog)"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:82
+msgid "Only you are seeing this page as you are the super admin"
+msgstr "Sólo tú ves esta página, ya que eres super admin"
+
+#: classes/WpMatomo/Admin/views/systemreport.php:75
+msgid "There are some issues with your system. Matomo will run, but you might experience some minor problems. See below for more information."
+msgstr "Hay algunos problemas con tu sistema. Matomo funcionará, pero es posible que experimente algunos problemas menores. Lee lo siguiente para obtener más información."
+
+#: classes/WpMatomo/Admin/views/summary.php:169
+msgid "Only users with view access will be able to view the content of the report."
+msgstr "Solo los usuarios con acceso a la vista podrán ver el contenido del informe."
+
+#: classes/WpMatomo/Admin/views/summary.php:168
+msgid "Did you know? You can embed any report into any page or post using a shortcode. Simply hover the title to find the correct shortcode."
+msgstr "¿Lo sabías? Puedes incrustar cualquier informe en cualquier página o entrada mediante un shortcode. Simplemente pasa el cursor sobre el título para averiguar el shortcode correcto."
+
+#: classes/WpMatomo/Admin/views/summary.php:61
+msgid "Change date:"
+msgstr "Cambiar fecha:"
+
+#: classes/WpMatomo/Admin/views/summary.php:57
+msgid "Looking for all reports and advanced features like segmentation, real time reports, and more?"
+msgstr "¿Estás buscando todos los informes y funciones avanzadas como segmentación, informes en tiempo real y más?"
+
+#: classes/WpMatomo/Admin/views/privacy_gdpr.php:78
+msgid "Let users opt-out of tracking"
+msgstr "Permitir que los usuarios rechacen el seguimiento"
+
+#: classes/WpMatomo/Admin/views/privacy_gdpr.php:70
+msgid "GDPR overview"
+msgstr "Resumen de RGPD"
+
+#: classes/WpMatomo/Admin/views/privacy_gdpr.php:63
+msgid "Matomo has an opt-out mechanism which lets users opt-out of web analytics tracking"
+msgstr "Matomo tiene un mecanismo de exclusión voluntaria que permite a los usuarios no permitir su seguimiento de analítica de web"
+
+#: classes/WpMatomo/Admin/views/privacy_gdpr.php:53
+msgid "Privacy is a fundamental right so by using Matomo you can rest assured you have 100% control over that data and can protect your user's privacy as it's on your own server."
+msgstr "La privacidad es un derecho fundamental, por lo que al usar Matomo puedes estar seguro de que tienes un 100% de control sobre esos datos y puedes proteger la privacidad de tus usuarios, ya que están en tu propio servidor."
+
+#: classes/WpMatomo/Admin/views/privacy_gdpr.php:23
+msgid "Matomo ensures the privacy of your users and analytics data! YOU keep control of your data."
+msgstr "¡Matomo garantiza la privacidad de tus usuarios y datos analíticos! Tú tienes el control de tus datos."
+
+#: classes/WpMatomo/Admin/views/tracking.php:739
+msgid "Force Matomo to use a specific protocol"
+msgstr "Forzar que Matomo use un protocolo específico"
+
+#: classes/WpMatomo/Admin/views/tracking.php:575
+msgid "Set CSS classes to be treated as outlinks"
+msgstr "Establecer las clases que deben ser tratadas como enlaces externos"
+
+#: classes/WpMatomo/Admin/views/tracking.php:562
+msgid "Set CSS classes to be treated as downloads"
+msgstr "Establecer las clases que deben ser tratadas como descargas"
+
+#: classes/WpMatomo/Admin/views/tracking.php:292
+msgid "Display Name (Not Recommended!)"
+msgstr "Nombre a mostrar (¡No recomendado!)"
+
+#: classes/WpMatomo/Admin/views/tracking.php:337
+msgid "This will add Matomo campaign parameters to RSS feed links."
+msgstr "Esto añadirá parámetros de campaña de Matomo a los enlaces del feed RSS."
+
+#: classes/WpMatomo/Admin/views/tracking.php:336
+msgid "Track RSS feed links as campaign"
+msgstr "Seguimiento de los enlaces de los feed RSS como campaña"
+
+#: classes/WpMatomo/Admin/views/tracking.php:328
+msgid "Track RSS feeds"
+msgstr "Monitorizar los feeds RSS"
+
+#: classes/WpMatomo/Admin/views/tracking.php:522
+msgid "Enable cross domain linking"
+msgstr "Activar los enlaces entre dominios"
+
+#: classes/WpMatomo/Admin/views/tracking.php:509
+msgid "Do not count subdomains as outlink"
+msgstr "No contar subdominios como enlace saliente"
+
+#: classes/WpMatomo/Admin/views/tracking.php:496
+msgid "Track subdomains in the same website"
+msgstr "Seguimiento de subdominios de la misma web"
+
+#: classes/WpMatomo/Admin/views/tracking.php:274
+msgid "Track admin pages"
+msgstr "Seguimiento de las páginas del escritorio"
+
+#: classes/WpMatomo/Admin/views/tracking.php:315
+msgid "Track 404"
+msgstr "Seguimiento de los 404"
+
+#: classes/WpMatomo/Admin/views/tracking.php:303
+msgid "Enable Matomo's advanced Site Search Analytics feature."
+msgstr "Usar la función avanzada de análisis de búsqueda de sitios de Matomo."
+
+#: classes/WpMatomo/Admin/views/tracking.php:302
+msgid "Track search"
+msgstr "Seguir las búsquedas"
+
+#: classes/WpMatomo/Admin/views/tracking.php:233
+msgid "Enable ecommerce"
+msgstr "Activar el comercio electrónico"
+
+#: classes/WpMatomo/Admin/views/tracking.php:609
+msgid "Track only visible content blocks"
+msgstr "Realizar seguimiento sólo de los bloques de contenido visibles"
+
+#: classes/WpMatomo/Admin/views/tracking.php:605
+msgid "Enable content tracking"
+msgstr "Activar el seguimiento de contenido"
+
+#: classes/WpMatomo/Admin/views/tracking.php:55
+msgid "You can use these variables: %1$s. %2$sLearn more%3$s"
+msgstr "Puedes utilizar estas variables: %1$s. %2$sAprende más%3$s"
+
+#: classes/WpMatomo/Admin/TrackingSettings.php:293
+msgid "Matomo will not add the tracking code itself. Use this mode if you want to add the tracking code by hand to your template files or you want to use another plugin to add the tracking code."
+msgstr "Matomo no añadirá el código de seguimiento. Utiliza esto, si quieres añadir el código de seguimiento a tus archivos de plantilla o utilizar otro plugin para añadir el código de seguimiento."
+
+#: classes/WpMatomo/Admin/views/access.php:95
+msgid ""
+"You can also install a WordPress plugin which lets you manage capabilities for each individual users. These are\n"
+"    the supported capabilities:"
+msgstr "También puedes instalar un plugin de WordPress que te permite administrar las capacidades de cada usuario individual. Estas son las capacidades disponibles:"
+
+#: classes/WpMatomo/Admin/views/access.php:71
+msgid "Super User"
+msgstr "Super User"
+
+#: classes/WpMatomo/Admin/views/access.php:67
+msgid "Write"
+msgstr "Write"
+
+#: classes/WpMatomo/Admin/views/access.php:65
+msgid "View"
+msgstr "View"
+
+#: classes/WpMatomo/Admin/views/get_started.php:66
+msgid "You may also need to mention that you are using Matomo Analytics on your website."
+msgstr "Es posible que también tengas que mencionar que estás utilizando Matomo Analytics en tu web."
+
+#: classes/WpMatomo/Admin/views/get_started.php:87
+msgid "Enable tracking now"
+msgstr "Activa el seguimiento"
+
+#: classes/WpMatomo/Admin/views/get_started.php:80
+msgid "Enable tracking"
+msgstr "Activar seguimiento"
+
+#: classes/WpMatomo/Admin/views/get_started.php:73
+msgid "Tracking is enabled"
+msgstr "El seguimiento está activado"
+
+#: classes/WpMatomo/Admin/views/info_bug_report.php:14
+msgid "Do you have a bug to report or a feature request?"
+msgstr "¿Tienes un error que reportar o una solicitud de una nueva funcionalidad?"
+
+#: classes/WpMatomo/Admin/views/info_shared.php:26
+msgid "Powerful web analytics for WordPress"
+msgstr "Potentes analíticas web para WordPress"
+
+#: classes/WpMatomo/Admin/views/info_matomo_desc.php:15
+msgid ""
+"%1$sMatomo Analytics%2$s is the most powerful\n"
+"    analytics platform for WordPress, designed for your success. It is our mission to help you grow\n"
+"    your business while giving you %3$sfull control over your data%4$s. All\n"
+"    data is stored in your WordPress. You own the data, nobody else."
+msgstr "%1$sMatomo Analytics%2$s es la plataforma de análisis más potente para WordPress, diseñada para que tengas éxito. Nuestra misión es ayudarte a hacer crecer tu negocio mientras te damos %3$scontrol completo de tus datos%4$s. Todos los datos se almacenan en tu WordPress. Tú eres el dueño de los datos, nadie más."
+
+#: classes/WpMatomo/Admin/views/info_multisite.php:23
+msgid "You are seeing this page as you are viewing the network admin. Matomo differentiates between two different multi site modes:"
+msgstr "Estás viendo esta página porque estás viendo el escritorio de red. Matomo diferencia entre dos modos multisitio diferentes:"
+
+#: classes/WpMatomo/Admin/views/info_multisite.php:21
+msgid "Matomo Analytics in Multi Site mode"
+msgstr "Matomo Analytics en modo Multisitio"
+
+#: classes/WpMatomo/Admin/SystemReport.php:1731
+msgid "Please check if any of these MySQL permission (grants) are missing and add them if needed."
+msgstr "Comprueba si falta alguno de estos permisos de MySQL (grants) y añádelos si fuera necesario."
+
+#: classes/WpMatomo/Admin/SystemReport.php:1731
+msgid "Missing permissions"
+msgstr "Permisos que faltan"
+
+#: classes/WpMatomo/Admin/SystemReport.php:1723
+msgid "Please check your MySQL user has these permissions (grants):"
+msgstr "Comprueba que tu usuario MySQL tiene estos permisos (grants):"
+
+#: classes/WpMatomo/Admin/SystemReport.php:1721
+#: classes/WpMatomo/Admin/SystemReport.php:1729
+#: classes/WpMatomo/Admin/SystemReport.php:1736
+msgid "Required permissions"
+msgstr "Permisos requeridos"
+
+#: classes/WpMatomo/Admin/SystemReport.php:597
+msgid "Tmp directory writable"
+msgstr "Escritura en el directorio Tmp"
+
+#: classes/WpMatomo/Admin/SystemReport.php:589
+msgid "Plugin directories"
+msgstr "Directorios del plugin"
+
+#: classes/WpMatomo/Admin/SystemReport.php:438
+msgid "%s is not readable. "
+msgstr "No se puede leer %s. "
+
+#: classes/WpMatomo/Admin/Menu.php:136 classes/WpMatomo/Admin/Menu.php:137
+#: classes/WpMatomo/Admin/Menu.php:232
+#: classes/WpMatomo/Admin/TrackingSettings.php:283
+msgid "Tag Manager"
+msgstr "Tag Manager"
+
+#: classes/WpMatomo/Admin/Menu.php:123 classes/WpMatomo/Admin/Menu.php:124
+#: classes/WpMatomo/Admin/Menu.php:231
+msgid "Reporting"
+msgstr "Informes"
+
+#: classes/WpMatomo/Admin/Menu.php:98 classes/WpMatomo/Admin/Menu.php:99
+msgid "Multi Site"
+msgstr "Multisitio"
+
+#: plugins/WordPress/Menu.php:60
+msgid "Go back to WordPress Admin Dashboard"
+msgstr "Volver al Escritorio de WordPress"
+
+#: classes/WpMatomo/Report/Renderer.php:59
+msgid "Sorry, you are not allowed to view this report."
+msgstr "Lo siento, no tienes permiso para ver este informe."
+
+#: classes/WpMatomo/Admin/views/tracking.php:820
+msgid "Want to embed the tracking code manually into your site or using a different plugin? No problem! Simply copy/paste below tracking code. Want to adjust it? %1$sCheck out our developer documentation.%2$s"
+msgstr "¿Quieres incrustar el código de seguimiento manualmente en tu sitio o usando un plugin diferente? ¡No hay problema! Simplemente copia/pega el siguiente código de seguimiento. ¿Quieres ajustarlo? %1$sConsulta nuestra documentación para desarrolladores.%2$s"
+
+#: classes/WpMatomo/Admin/views/summary.php:170
+msgid "Note: Embedding report data can be tricky if you are using caching plugins that cache the entire HTML of your page or post. In case you are using such a plugin, we recommend you disable the caching for these pages."
+msgstr "Nota: Incrustar datos de informe puede ser complicado si usas plugins de almacenamiento en caché que almacenan en caché todo el HTML de tus páginas o entradas. En caso de que estés utilizando un plugin de este tipo, te recomendamos que desactives el almacenamiento en caché para estas páginas."
+
+#: classes/WpMatomo/Admin/views/privacy_gdpr.php:33
+msgid "The source code of the software is open-source so hundreds of people have reviewed it to ensure it is %1$ssecure%2$s and keeps your data private."
+msgstr "El código fuente del software es de código abierto por lo que cientos de personas lo han revisado para asegurarse de que es %1$sseguro%2$s y de que mantiene tus datos privados."
+
+#: classes/WpMatomo/Admin/views/privacy_gdpr.php:28
+msgid "Matomo Analytics is privacy by design. All data collected is stored only within your own MySQL database, no other business (or Matomo team member) can access any of this information, and logs or report data will never be sent to other servers by Matomo"
+msgstr "Matomo Analytics está diseñado para la privacidad. Todos los datos recopilados se almacenan solo en tu propia base de datos MySQL, ninguna otra empresa (ni siquiera el equipo de Matomo) puede acceder a ninguna de esta información, y los registros o datos de informes nunca serán enviados a otros servidores por Matomo"
+
+#: classes/WpMatomo/Admin/views/tracking.php:565
+#: classes/WpMatomo/Admin/views/tracking.php:578
+msgid "See %1$sMatomo JavaScript Tracking Client reference%2$s."
+msgstr "Consulta la %1$sreferencia del seguimiento de clientes por JavaScript de Matomo%2$s."
+
+#: classes/WpMatomo/Admin/views/tracking.php:550
+msgid "Replace Matomo's default file extensions for download tracking, divided by a vertical bar (&#124;). Leave blank to keep Matomo's default settings (recommended)."
+msgstr "Reemplaza las extensiones de archivo predeterminadas de Matomo para el seguimiento de descargas, separadas por una barra vertical (&#124;). Déjalo en blanco para mantener los ajustes predeterminados de Matomo."
+
+#: classes/WpMatomo/Admin/views/tracking.php:766
+msgid "Adds data-cfasync=false to the script tag, e.g., to ask Rocket Loader to ignore the script."
+msgstr "Añade data-cfasync=false a la etiqueta del script, por ejemplo, para pedir a Rocket Loader que ignore el script."
+
+#: classes/WpMatomo/Admin/views/tracking.php:481
+msgid "Referral timeout (seconds)"
+msgstr "Tiempo de espera de referidos (segundos)"
+
+#: classes/WpMatomo/Admin/views/tracking.php:316
+msgid "Matomo can automatically add a 404-category to track 404-page-visits."
+msgstr "Matomo puede añadir automáticamente una categoría 404 para realizar un seguimiento de las visitas a las páginas 404."
+
+#: classes/WpMatomo/Admin/views/exclusion_settings.php:69
+msgid "Choose users by user role you do %1$snot%2$s want to track."
+msgstr "Elige por rol de usuario los usuarios de los que %1$sno%2$s quieres realizar seguimiento."
+
+#: classes/WpMatomo/Admin/views/info_bug_report.php:18
+msgid "Please read the recommendations on writing a good %1$sbug report%2$s or %3$sfeature request%4$s. Then register or login to %5$sour issue tracker%6$s and create a %7$snew issue%8$s."
+msgstr "Por favor, lee las recomendaciones sobre cómo escribir un buen %1$sinfome de errores%2$s o %3$speticiones de funcionalidades%4$s. A continuación, regístrate o inicia sesión en %5$snuestro sistema de soporte%6$s y añade una %7$snueva incidencia%8$s."
+
+#: plugins/WordPress/WordPress.php:148
+msgid "In WordPress Admin go to Matomo Analytics => Settings => Tracking to embed the tracking code."
+msgstr "En el escritorio de WordPress ve a Matomo Analytics => Ajustes => Seguimiento para incrustar el código de seguimiento."
+
+#: plugins/WordPress/Menu.php:60
+msgid "WordPress Admin"
+msgstr "Escritorio de WordPress"
+
+#: classes/WpMatomo/Admin/views/tracking.php:523
+msgid "When enabled, it will make sure to use the same visitor ID for the same visitor across several domains. This only works when this feature is enabled because the visitor ID is stored in a cookie and cookies cannot be read when on a different domain. When this feature is enabled, it will append a URL parameter \"pk_vid\" that contains the visitor ID when a user clicks on a URL that belongs to one of your domains. For this feature to work, you also have to configure which domains should be treated as local in your Matomo website settings."
+msgstr "Cuando está activado, se asegurará de usar el mismo identificador de visitante para el mismo visitante en dominios distintos. Esto solo funciona cuando esta característica está activada porque el IDENTIFICADOR de visitante se almacena en una cookie y no se puede leer en el otro dominio de forma predeterminada. Cuando esta característica está activada, añadirá un parámetro de URL \"pk_vid\" que contiene el identificador de visitante cuando un usuario hace clic en una dirección URL que pertenece a uno de tus dominios. Para que esta característica funcione, también tienes que configurar qué dominios deben tratarse como locales en tus ajustes de sitio de Matomo."
+
+#: classes/WpMatomo/Admin/views/info_multisite.php:31
+msgid "In this mode, the tracking and access settings are managed by each individual site. They cannot be managed in one central place for all sites. An administrator or any user with the \"Matomo super user\" role can change these settings."
+msgstr "En este modo, los ajustes de seguimiento y acceso son gestionados por cada sitio individual. No pueden ser gestionados en un lugar central para todos los sitios. Un administrador o cualquier usuario con el perfil «Superusuario de Matomo» puede cambiar estos ajustes."
+
+#: classes/WpMatomo/Admin/views/info_multisite.php:26
+msgid "An administrator of a site cannot view or change these settings."
+msgstr "Un administrador de un sitio no puede ver o cambiar estos ajustes."
+
+#: classes/WpMatomo/Admin/views/info_multisite.php:25
+msgid "In this mode, the tracking and access settings are managed in the network admin in one place and apply to all sites."
+msgstr "En este modo, los ajustes de seguimiento y acceso son gestionados en la administración de la red en un solo lugar y se aplica a todos los sitios."
+
+#: classes/WpMatomo/Admin/views/info.php:70
+#: classes/WpMatomo/Admin/views/info_newsletter.php:32
+msgid "Newsletter"
+msgstr "Boletín"
+
+#: classes/WpMatomo/Admin/Menu.php:168 classes/WpMatomo/Admin/Menu.php:169
+#: classes/WpMatomo/Admin/views/info.php:95
+msgid "Marketplace"
+msgstr "Mercado"
+
+#: classes/WpMatomo/Admin/views/access.php:77
+msgid "Roles"
+msgstr "Perfiles"
+
+#: classes/WpMatomo/Admin/views/tracking.php:234
+msgid "Enable to track Ecommerce orders, abandoned carts and product views for WooCommerce, Easy Digital Downloads, MemberPress, and more. Disabling this feature will stop tracking ecommerce data and remove Ecommerce reports from the Matomo display."
+msgstr "Matomo puede realizar un seguimiento de pedidos de comercio electrónico, carritos abandonados y vistas de productos de WooCommerce, Easy Digital Downloads, MemberPress y otros plugins. Desactivar esta característica también eliminará los informes de comercio electrónico de la interfaz de usuario de Matomo."
+
+#: classes/WpMatomo/Admin/views/info_multisite.php:37
+msgid ""
+"If you are managing quite a few sites or have quite a bit of traffic then we recommend installing %1$sMatomo On-Premise%2$s separately outside WordPress (it's free as well) and use it in combination with the %3$sConnect Matomo%4$s WordPress plugin.\n"
+"        Your Matomo will then run a lot faster, you can put Matomo on a separate server if needed, and it allows you to make use of additional features such as %5$sRoll-Up Reporting%6$s."
+msgstr "Si estás administrando bastantes sitios o tienes bastante tráfico, entonces te recomendamos instalar %1$sMatomo On-Premise%2$s por separado fuera de WordPress (también es gratis) y usarlo en combinación con el plugin de WordPress %3$sWP-Matomo%4$s. Tu Matomo se ejecutará mucho más rápido, puedes poner Matomo en un servidor separado si es necesario, y te permite hacer uso de características adicionales como %5$sInformes acumulados%6$s."
+
+#: classes/WpMatomo/Admin/views/tracking.php:823
+msgid "<noscript> tracking code"
+msgstr "Código de seguimiento <noscript>"
+
+#: classes/WpMatomo/Admin/views/tracking.php:276
+msgid "Enable to track users on WordPress admin pages (%1$sremember to configure the tracking filter appropriately%2$s)."
+msgstr "Activar el seguimiento de los usuarios en las páginas del escritorio (%1$srecuerda que debes configurar el filtro de seguimiento apropiado%2$s)."
